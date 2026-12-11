@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-11T03:24:08.095Z",
+  "publishedAt": "2026-12-11T05:11:23.182Z",
   "mods": [
     {
       "author": {
@@ -436,7 +436,7 @@
       ],
       "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
-      "downloads": 2089,
+      "downloads": 2090,
       "cdnHits": 3165
     },
     {
@@ -839,7 +839,7 @@
       ],
       "version": "1.1.1",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 884,
+      "downloads": 888,
       "cdnHits": 0
     },
     {
@@ -1529,7 +1529,7 @@
       ],
       "version": "1.0.12",
       "source": "diguo520/evejs-mod-evejs-cntext-fix",
-      "downloads": 1693,
+      "downloads": 1697,
       "cdnHits": 2
     },
     {
@@ -1798,7 +1798,7 @@
       ],
       "version": "1.3.8",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 3219,
+      "downloads": 3221,
       "cdnHits": 6
     },
     {
@@ -1988,7 +1988,7 @@
       ],
       "version": "0.2.2",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-console",
-      "downloads": 65,
+      "downloads": 70,
       "cdnHits": 0
     },
     {
@@ -2034,7 +2034,7 @@
       ],
       "version": "0.1.9",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-combat",
-      "downloads": 211,
+      "downloads": 218,
       "cdnHits": 0
     },
     {
@@ -2087,7 +2087,7 @@
       ],
       "version": "1.0.2",
       "source": "HotshotGOGOGO/evejs-mod-corp-mining",
-      "downloads": 62,
+      "downloads": 68,
       "cdnHits": 0
     },
     {
@@ -2973,7 +2973,7 @@
       ],
       "version": "1.0.0",
       "source": "JonnyTC/evejs-mod-evejs-slimitem-name-unicode",
-      "downloads": 185,
+      "downloads": 186,
       "cdnHits": 0
     },
     {
@@ -4046,7 +4046,7 @@
       ],
       "version": "1.1.6",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 1131,
+      "downloads": 1132,
       "cdnHits": 6
     },
     {
@@ -4360,7 +4360,7 @@
       "tags": [],
       "version": "1.3.25",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 114,
+      "downloads": 116,
       "cdnHits": 0
     },
     {
@@ -5501,7 +5501,7 @@
       ],
       "version": "1.24.0",
       "source": "xxxuan42/evejs-mod-evejs-jumpdrive-to-star",
-      "downloads": 850,
+      "downloads": 851,
       "cdnHits": 9
     },
     {
@@ -5546,7 +5546,7 @@
       ],
       "version": "1.3.0",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 925,
+      "downloads": 926,
       "cdnHits": 0
     },
     {
@@ -5699,7 +5699,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "d6SLA7/JTuvpMNQ4beyyiLxHIkF776ByxT3Fw5V5Aw0r3IE5pPa8GCWU9aBHmGFU6VDd02Z8cgdwIcy0BblQAg==",
-    "signedAt": "2026-12-11T03:24:08.100Z"
+    "sig": "s4SbTZcEtgQr4ikDwC9MR1Gh5vTJbiLRtlHjf8GEAiU2bYpB8uM34oKWMcIMuIbe7/X3dp4M0aDNny8q+ge7Ag==",
+    "signedAt": "2026-12-11T05:11:23.189Z"
   }
 }
