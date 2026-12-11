@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-11T03:08:12.863Z",
+  "publishedAt": "2026-12-11T03:19:56.719Z",
   "mods": [
     {
       "author": {
@@ -1072,7 +1072,7 @@
       "tags": [],
       "version": "0.2.3",
       "source": "MateralCMX/evejs-mod-npc-extension-core",
-      "downloads": 305,
+      "downloads": 306,
       "cdnHits": 0
     },
     {
@@ -1529,7 +1529,7 @@
       ],
       "version": "1.0.12",
       "source": "diguo520/evejs-mod-evejs-cntext-fix",
-      "downloads": 1691,
+      "downloads": 1692,
       "cdnHits": 2
     },
     {
@@ -1998,7 +1998,7 @@
         "name": "没名堂"
       },
       "category": "AI",
-      "changelog": "· 更新了新人物新军团无法识别问题，在网页界面上增加了重新识别军团按钮，应该可以解决问题。。。",
+      "changelog": "再次更新，修复BUG，如有问题欢迎提出。",
       "conflicts": [],
       "delisted": false,
       "description": "军团AI·舰队：0.0 驻地自动刷异常，需要本地有军团办公室，/fleet go启动舰队，/fleet stop收队，/fleet status查看现有舰队状态。可以和军团控制台一起使用，更加便利。",
@@ -2007,7 +2007,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-combat/releases/download/v0.1.8/corp-ai-combat-0.1.8.zip"
+          "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-combat/releases/download/v0.1.9/corp-ai-combat-0.1.9.zip"
         }
       ],
       "evejsVersions": [
@@ -2018,23 +2018,23 @@
       "highlights": [],
       "history": [],
       "id": "corp-ai-combat",
-      "publishedAt": "2026-12-10",
+      "publishedAt": "2026-12-11",
       "readme": [
         "详见MOD里的README"
       ],
       "repo": "https://github.com/HotshotGOGOGO/evejs-mod-corp-ai-combat",
       "requiresRestart": true,
-      "sha256": "784fd5a2fe0c5fc55df4a717073b7bea23a210f278137529e0abea7229131050",
-      "sizeBytes": 49425,
+      "sha256": "1ba691e17ffd1c1738faad125b639e717a0c1276add5a98153ad6429e387cbc7",
+      "sizeBytes": 60866,
       "tags": [
         "战斗",
         "刷怪",
         "舰队",
         "0.0"
       ],
-      "version": "0.1.8",
+      "version": "0.1.9",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-combat",
-      "downloads": 210,
+      "downloads": 211,
       "cdnHits": 0
     },
     {
@@ -2044,7 +2044,7 @@
         "name": "没名堂"
       },
       "category": "AI",
-      "changelog": "· 更新了新人物新军团无法识别问题，在网页界面上增加了重新识别军团按钮，应该可以解决问题。。。",
+      "changelog": "再次更新，修复BUG，如有问题欢迎提出。",
       "conflicts": [
         "corp-moon-direct",
         "corp-site-mining"
@@ -2056,7 +2056,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-mining/releases/download/v1.0.1/corp-mining-1.0.1.zip"
+          "url": "https://github.com/HotshotGOGOGO/evejs-mod-corp-mining/releases/download/v1.0.2/corp-mining-1.0.2.zip"
         }
       ],
       "evejsVersions": [
@@ -2070,14 +2070,14 @@
       ],
       "history": [],
       "id": "corp-mining",
-      "publishedAt": "2026-12-10",
+      "publishedAt": "2026-12-11",
       "readme": [
         "AI自动挖矿，需要通过另一个MOD，军团控制台来控制，玩家不在线也能继续工作。"
       ],
       "repo": "https://github.com/HotshotGOGOGO/evejs-mod-corp-mining",
       "requiresRestart": true,
-      "sha256": "2d2eda774bbb4c09d6a8c7af2bfd494e2ce0045954b4a560fa4e00ffa55d6b6d",
-      "sizeBytes": 127636,
+      "sha256": "da0deb4caf27a26126632dfe2b64cc57337332f7361f87e37fd24c292b48b349",
+      "sizeBytes": 127637,
       "tags": [
         "采矿",
         "月矿",
@@ -2085,7 +2085,7 @@
         "舰队",
         "AI"
       ],
-      "version": "1.0.1",
+      "version": "1.0.2",
       "source": "HotshotGOGOGO/evejs-mod-corp-mining",
       "downloads": 62,
       "cdnHits": 0
@@ -5699,7 +5699,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "lyKavMogUfhPTXjR/WYSrHRnYl7Cms/BH18H5TkDVS1Q0+xWKRImToCena/32XTWcdSz5Y7F2oe61VEhyshhBQ==",
-    "signedAt": "2026-12-11T03:08:12.869Z"
+    "sig": "iXyxULXVt87HdmikNx2aq9QuwOU5fPw4a/lKlCsylshNvINgGXn/9BB7SReYhJ2zSyULuahPwPwz6Nvcw4cVDQ==",
+    "signedAt": "2026-12-11T03:19:56.725Z"
   }
 }
