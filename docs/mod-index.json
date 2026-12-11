@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-11T03:19:56.719Z",
+  "publishedAt": "2026-12-11T03:24:08.095Z",
   "mods": [
     {
       "author": {
@@ -839,7 +839,7 @@
       ],
       "version": "1.1.1",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 882,
+      "downloads": 884,
       "cdnHits": 0
     },
     {
@@ -1529,7 +1529,7 @@
       ],
       "version": "1.0.12",
       "source": "diguo520/evejs-mod-evejs-cntext-fix",
-      "downloads": 1692,
+      "downloads": 1693,
       "cdnHits": 2
     },
     {
@@ -1988,7 +1988,7 @@
       ],
       "version": "0.2.2",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-console",
-      "downloads": 64,
+      "downloads": 65,
       "cdnHits": 0
     },
     {
@@ -5699,7 +5699,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "iXyxULXVt87HdmikNx2aq9QuwOU5fPw4a/lKlCsylshNvINgGXn/9BB7SReYhJ2zSyULuahPwPwz6Nvcw4cVDQ==",
-    "signedAt": "2026-12-11T03:19:56.725Z"
+    "sig": "d6SLA7/JTuvpMNQ4beyyiLxHIkF776ByxT3Fw5V5Aw0r3IE5pPa8GCWU9aBHmGFU6VDd02Z8cgdwIcy0BblQAg==",
+    "signedAt": "2026-12-11T03:24:08.100Z"
   }
 }
